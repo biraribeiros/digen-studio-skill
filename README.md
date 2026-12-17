@@ -5,7 +5,7 @@ Skill e comando `/digen` para o Claude Code gerar **imagens e vídeos pelo MCP o
 ## Instalar
 
 ```powershell
-git clone https://github.com/<seu-usuario>/digen-studio-skill
+git clone https://github.com/biraribeiros/digen-studio-skill
 cd digen-studio-skill
 powershell -ExecutionPolicy Bypass -File scripts\install.ps1
 ```
