@@ -12,6 +12,15 @@ powershell -ExecutionPolicy Bypass -File scripts\install.ps1
 
 O script copia a skill para `~/.claude/skills/digen-studio` e o comando para `~/.claude/commands/digen.md`, e instala o MCP `digen-agent` pedindo a sua chave `digen_xxx` em entrada oculta (crie em <https://agent.digen.ai/en?account=api-keys>). Use `-SemMcp` para instalar só a skill e `-Visivel` se a entrada oculta falhar ao colar. Reinicie o Claude Code depois.
 
+Se colar no terminal falhar (ex.: terminal do VS Code), cole a chave em um arquivo de texto no editor, salve e use `-ArquivoChave`:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File scripts\install.ps1 -ArquivoChave C:\caminho\digen_api_key.txt -Escopo user -Forcar -ApagarArquivo
+```
+
+O script informa o tamanho da chave lida (sem mostrar o valor) e testa a conexão no final.
+
+
 Para instalar em um projeto (pasta `.claude` fora do perfil do usuário), use `-Destino`; o MCP então fica registrado só nesse projeto:
 
 ```powershell
